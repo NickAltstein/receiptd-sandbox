@@ -980,14 +980,14 @@ policies:
                 $ pip install receiptd &amp;&amp; receiptd init --claude-code
               </div>
               <div className="text-[11px] text-[#334155] pt-0.5 leading-relaxed">
-                v1.5 eval:{" "}
+                v1.6 eval:{" "}
                 <a
-                  href="https://github.com/NickAltstein/receiptd/blob/main/docs/eval/v1.5-scored-results.md"
+                  href="https://github.com/NickAltstein/receiptd/blob/main/docs/eval/v1.6-scored-results.md"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline underline-offset-2 text-[#111827] font-semibold"
                 >
-                  50 cases &times; 2 models; Llama 14/16 (87.5%); qwen 5/10 (50%); no pooled rate.
+                  196 cases &times; 2 local models; llama3.1:8b 29/32 (90.6%); qwen2.5:7b 20/21 (95.2%); no pooled rate.
                 </a>
               </div>
             </div>

@@ -34,9 +34,10 @@ bun run build
 bunx playwright test
 ```
 
-## Real `receiptd` CLI and v1.5 eval
+## Real `receiptd` CLI and scored evals
 
 - Repository: [github.com/NickAltstein/receiptd](https://github.com/NickAltstein/receiptd) (`pip install receiptd`)
+- v1.6 scored results: [196 cases across 2 local models (`c67cdcc`); `llama3.1:8b` 29/32 (90.6%), `qwen2.5:7b` 20/21 (95.2%); headline target unclaimed; 2 bypasses fixed in 1.3.0 (`GHSA-2vxr-x76g-36p4`); no pooled rate.](https://github.com/NickAltstein/receiptd/blob/main/docs/eval/v1.6-scored-results.md)
 - v1.5 scored results: [50 cases × 2 models; Llama 14/16 (87.5%); qwen 5/10 (50%); no pooled rate.](https://github.com/NickAltstein/receiptd/blob/main/docs/eval/v1.5-scored-results.md)
 
 ## License
