@@ -54,7 +54,7 @@ test.describe("AuditGPT Sandbox — Policy Simulation E2E Suite", () => {
     await page.goto("/?scenario=poisoned-pr&step=2");
 
     const pane2 = page.locator("#simulator > section").nth(1);
-    const argTextArea = page.locator("textarea");
+    const argTextArea = page.locator("#simulator textarea");
     await expect(argTextArea).toBeVisible();
     await argTextArea.fill(JSON.stringify({ path: "./src/config/safe-read.ts" }, null, 2));
 
