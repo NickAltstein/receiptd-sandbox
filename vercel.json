@@ -7,14 +7,9 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/www.auditgpt.ai/:path*",
-      "destination": "https://auditgpt.ai/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/sandbox",
-      "destination": "/",
-      "permanent": true
+      "source": "/(.*)",
+      "destination": "https://startd.app/lab",
+      "statusCode": 301
     }
   ],
   "headers": [
@@ -37,4 +32,3 @@
     }
   ]
 }
-

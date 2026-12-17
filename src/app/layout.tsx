@@ -14,19 +14,19 @@ const fragmentMono = Fragment_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sandbox.auditgpt.ai"),
-  title: "Receiptd Policy Simulation — Browser Sandbox",
+  metadataBase: new URL("https://www.startd.app"),
+  title: "Startd Lab — Receiptd Policy Simulation",
   description:
     "Browser-side simulation of Receiptd's PreToolUse policy gate: watch a hooked tool call block with exit 2, check a receipt, and trip tamper detection on a one-byte change.",
   alternates: {
-    canonical: "/",
+    canonical: "/lab",
   },
   openGraph: {
-    title: "Receiptd Policy Simulation — Browser Sandbox",
+    title: "Startd Lab — Receiptd Policy Simulation",
     description:
       "Browser-side simulation of Receiptd's PreToolUse policy gate with sorted-key JSON receipts and one-byte tamper detection.",
-    url: "https://sandbox.auditgpt.ai",
-    siteName: "Receiptd Policy Simulation",
+    url: "https://www.startd.app/lab",
+    siteName: "Startd Lab",
     images: [
       {
         url: "/og-sandbox.png",

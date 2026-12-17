@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | AuditGPT",
-  description: "Privacy Policy for the AuditGPT platform, CLI tools, and Receiptd runtime components.",
+  title: "Privacy Policy | Startd",
+  description: "Privacy Policy for the Startd platform, CLI tools, and Receiptd runtime components.",
 };
 
 export default function PrivacyPage() {
@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <div className="max-w-3xl mx-auto space-y-8 bg-white p-8 sm:p-10 rounded-[1.25rem] border border-[rgba(36,36,38,0.08)] shadow-xs">
         <div className="border-b border-slate-200/80 pb-6 flex items-center justify-between">
           <Link
-            href="/"
+            href="/lab"
             className="font-mono text-xs text-[#58718a] hover:underline flex items-center gap-1.5"
           >
             &larr; Back to the sandbox
@@ -23,7 +23,7 @@ export default function PrivacyPage() {
 
         <div className="space-y-2">
           <h1 className="font-sans text-3xl sm:text-4xl text-[#111827] font-extrabold tracking-[-0.025em]">
-            AuditGPT Privacy Policy
+            Startd Privacy Policy
           </h1>
           <p className="font-mono text-xs text-[#667085]">
             Last Updated: November 10, 2026 &bull; Effective Date: November 10, 2026
@@ -32,7 +32,7 @@ export default function PrivacyPage() {
 
         <div className="prose prose-slate text-sm leading-relaxed space-y-6 text-[#242426]">
           <p>
-            AuditGPT Inc. (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our website (<code className="text-sky-300 font-mono text-xs">auditgpt.ai</code>), CLI tools, and GitHub integrations.
+            Startd Inc. (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our website (<code className="text-sky-300 font-mono text-xs">startd.app/lab</code>), CLI tools, and GitHub integrations.
           </p>
 
           <section className="space-y-2">
@@ -50,10 +50,10 @@ export default function PrivacyPage() {
 
           <section className="space-y-2">
             <h2 className="text-base font-semibold text-white font-mono uppercase tracking-wide">
-              2. Website Operations &amp; Logging (auditgpt.ai)
+              2. Website Operations &amp; Logging (startd.app/lab)
             </h2>
             <p>
-              When you visit the <code className="text-sky-300 font-mono text-xs">auditgpt.ai</code> website:
+              When you visit the <code className="text-sky-300 font-mono text-xs">startd.app/lab</code> website:
             </p>
             <ul className="list-disc list-inside space-y-1.5 text-slate-400">
               <li><strong>Interactive Simulator State:</strong> The Blast-Radius Simulator executes entirely in your browser via client-side WebCrypto. Execution state, simulated vectors, and hashes remain in your browser memory and URL parameters; they are not sent to or stored on our servers.</li>
@@ -67,7 +67,7 @@ export default function PrivacyPage() {
               3. How We Use Information
             </h2>
             <ul className="list-disc list-inside space-y-1.5 text-slate-400">
-              <li>To provide, maintain, and improve the <code className="text-sky-300 font-mono text-xs">auditgpt.ai</code> web interface and browser sandbox.</li>
+              <li>To provide, maintain, and improve the <code className="text-sky-300 font-mono text-xs">startd.app/lab</code> web interface and browser sandbox.</li>
               <li>To communicate with you regarding service updates, security advisories, or account management.</li>
               <li>To prevent abuse, unauthorized access, or malicious activity against our infrastructure.</li>
             </ul>
@@ -90,7 +90,7 @@ export default function PrivacyPage() {
               We utilize trusted third-party subprocessors for specific operational functions:
             </p>
             <ul className="list-disc list-inside space-y-1.5 text-slate-400">
-              <li><strong>Vercel:</strong> Web hosting and edge routing for <code className="text-sky-300 font-mono text-xs">auditgpt.ai</code>.</li>
+              <li><strong>Vercel:</strong> Web hosting and edge routing for <code className="text-sky-300 font-mono text-xs">startd.app/lab</code>.</li>
               <li><strong>Stripe:</strong> Secure payment processing for commercial tier subscribers.</li>
             </ul>
           </section>
@@ -103,13 +103,13 @@ export default function PrivacyPage() {
               If you have questions regarding this Privacy Policy or our data practices, contact us at:
             </p>
             <p className="font-mono text-xs text-sky-400">
-              Email: security@auditgpt.ai / nickaltstein@gmail.com
+              Email: security@startd.app / nickaltstein@gmail.com
             </p>
           </section>
         </div>
 
         <div className="pt-8 border-t border-[#222733] font-mono text-xs text-slate-500 flex justify-between">
-          <span>&copy; 2026 AuditGPT Inc. All rights reserved.</span>
+          <span>&copy; 2026 Startd Inc. All rights reserved.</span>
           <Link href="/terms" className="text-slate-400 hover:text-white underline">
             Terms of Service
           </Link>

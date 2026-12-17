@@ -1,7 +1,7 @@
 {
   "name": "receiptd-sandbox",
   "version": "1.0.0",
-  "description": "Interactive Blast-Radius Simulator & Deterministic Interceptor for Autonomous AI Agents",
+  "description": "Startd Lab — interactive Receiptd policy simulation and blast-radius verifier",
   "author": "Nick Altstein",
   "license": "MIT",
   "scripts": {

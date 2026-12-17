@@ -456,10 +456,10 @@ policies:
               />
             </a>
             <a
-              href="https://auditgpt.ai"
+              href="https://www.startd.app/audit"
               className="hidden sm:inline font-mono text-[11px] text-[#667085] hover:text-[#111827] transition-colors whitespace-nowrap"
             >
-              hosted on auditgpt.ai
+              built into Startd
             </a>
             <span className="hidden xl:inline-flex items-center rounded-full bg-slate-100 border border-slate-200/80 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-[#475467] whitespace-nowrap shrink-0">
               Policy simulation
@@ -1013,20 +1013,20 @@ policies:
           <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
             <img src="/receiptd-lockup-black.png" alt="Receiptd" width={501} height={128} className="h-4 w-auto opacity-80" />
             <span>&bull;</span>
-            <span>&copy; 2026 AuditGPT.ai</span>
+            <span>&copy; 2026 Startd</span>
             <span>&bull;</span>
             <span>Runtime Evidence: <a href="https://github.com/NickAltstein/receiptd" target="_blank" rel="noopener noreferrer" className="text-[#16a34a] font-semibold hover:underline">Receiptd</a></span>
             <span>&bull;</span>
             <span>Trace Replay: <a href="https://github.com/NickAltstein/infini" target="_blank" rel="noopener noreferrer" className="text-[#58718a] font-semibold hover:underline">INFINI</a></span>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1">
-            <a href="https://auditgpt.ai" className="hover:text-[#111827] transition-colors">
-              &larr; Return to AuditGPT.ai
+            <a href="https://www.startd.app/audit" className="hover:text-[#111827] transition-colors">
+              &larr; Startd / Audit
             </a>
-            <a href="/terms" className="hover:text-[#111827] transition-colors">
+            <a href="/lab/terms" className="hover:text-[#111827] transition-colors">
               Terms of Service
             </a>
-            <a href="/privacy" className="hover:text-[#111827] transition-colors">
+            <a href="/lab/privacy" className="hover:text-[#111827] transition-colors">
               Privacy Policy
             </a>
             <span className="text-[#16a34a]">Runs entirely in your browser</span>

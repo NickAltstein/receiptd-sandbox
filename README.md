@@ -1,4 +1,6 @@
-# Receiptd Policy Simulation (`sandbox.auditgpt.ai`)
+# Startd Lab — Receiptd Policy Simulation (`startd.app/lab`)
+
+> **Migrated:** this experience now lives inside Startd at **[startd.app/lab](https://www.startd.app/lab)**. `sandbox.auditgpt.ai` permanently 301-redirects there. Receiptd powers Startd's signed receipts.
 
 Browser-side simulation of [Receiptd](https://github.com/NickAltstein/receiptd)'s `PreToolUse` tool-call policy gate, sorted-key JSON receipts, and one-byte tamper detection.
 

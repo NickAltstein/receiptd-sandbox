@@ -43,7 +43,7 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* AuditGPT Design Tokens (aligned with auditgpt.ai) */
+/* Startd Lab design tokens (migrated from auditgpt.ai) */
 :root {
   --radius: 1.25rem;
 
